@@ -6,15 +6,10 @@ Entre 1999 e 2019, cantou com o Grupo Raquel Rabello em cerimônias religiosas, 
 
 Em estúdio, gravou vocais principais e de apoio para compositores e artistas como Sílvio Brito. Também gravou vozes-guia no estilo italiano tradicional para faixas de karaokê usadas por músicos em ensaios. Seu trabalho para empresas inclui jingles e apresentações em eventos corporativos.
 
-Desde 2021, é vocalista da banda de rock Rockin'Sounds. Em 2025, passou a cantar também na One Day Rock.
+Desde 2021, é vocalista da banda de rock [Rockin'Sounds](/cantor/rockin_sounds). Em 2025, passou a cantar também na One Day Rock.
 
 ## Trajetória no vip
 
 - Participação: 2023-05-13 - atual
 - Voz: Baixo
-- Destaques: Integra o naipe dos baixos desde 2023 e participou das estreias no Tonton e no Nimbus.
-
-## Links
-
-- [YouTube](https://youtube.com/@siaief20178)
-- [Rockin'Sounds no Instagram](https://instagram.com/rockin_sounds)
+- Destaques: Integra o naipe dos baixos desde 2023 e participou da estreia no Tonton (2023) e nos concertos no Nimbus (2024), na Confraria V8 e no Festival Coralusp (2026).
