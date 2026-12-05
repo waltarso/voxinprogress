@@ -751,12 +751,17 @@
         "ano": 1977,
         "duracao": "5:20",
         "dificuldade": 5,
-        "observacoes": "Arranjo focado em vozes femininas, com acompanhamento das vozes masculinas em bocca chiusa.",
+        "observacoes": "Canção de Jon Anderson que transmite um sentimento de celebração leve das alegrias simples da vida, dos sonhos e da imaginação, afastando-se de tensões ou estruturas complexas para criar uma música que parecesse flutuante, contemplativa e otimista.",
         "storagePath": "Introspective/Wonderous_Stories",
         "image": "Wonderous_Stories.avif",
         "files": [
             {
-                "type": "mp3"
+                "type": "mp3",
+                "voice": "Bai"
+            },
+            {
+                "type": "mp3",
+                "voice": "Bar"
             },
             {
                 "type": "mp3",
@@ -771,6 +776,18 @@
                 "voice": "Sop"
             },
             {
+                "type": "mp3",
+                "voice": "Ten"
+            },
+            {
+                "type": "mp3",
+                "voice": "Tutti"
+            },
+            {
+                "type": "mp3",
+                "voice": "Click"
+            },
+            {
                 "type": "pdf",
                 "voice": "Bai"
             },
@@ -781,14 +798,6 @@
             {
                 "type": "pdf",
                 "voice": "Con"
-            },
-            {
-                "type": "pdf",
-                "voice": "Fem"
-            },
-            {
-                "type": "pdf",
-                "voice": "Mas"
             },
             {
                 "type": "pdf",
